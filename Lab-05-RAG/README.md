@@ -20,21 +20,6 @@ When a user submits a question, the system converts the question into an embeddi
 
 The RAG application was successfully launched and tested using a university assessment brief in PDF format. Testing demonstrated PDF processing and question answering in English and Sinhala. However, some questions produced irrelevant or incomplete responses, highlighting limitations in document retrieval and answer generation.
 
-### Figure 1 – Application Interface
-![Application Interface](01_app_interface.png)
-
-### Figure 2 – PDF Processing
-![PDF Processing](02_pdf_processed.png)
-
-### Figure 3 – English Question and Answer
-![English Question](03_english_question.png)
-
-### Figure 4 – Sinhala Question and Answer
-![Sinhala Question](04_sinhala_question.png)
-
-### Figure 5 – Retrieval Limitation
-![Retrieval Limitation](05_retrieval_limitation.png)
-
 ## Observations
 
 During testing, the application successfully processed the uploaded university assessment PDF.
