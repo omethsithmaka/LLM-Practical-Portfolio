@@ -1,20 +1,31 @@
+# Lab 02 – AI in Everyday Challenges
 
-# Lab 02 – LLM Everyday Life
+## 1. Objective
+To apply Large Language Models (LLMs) to solve an everyday challenge faced by university students.
 
-## Objective
-To explore the applications of Large Language Models in everyday life.
+## 2. Product Concept
+**Product Name:** UniFlow – AI Study Companion
 
-## Tasks and Implementation
-Details of the practical activities completed will be documented here.
+UniFlow is an AI-powered student planner designed to help university students manage lectures, assignments, deadlines and study schedules in one place.
 
-## Group Activity
-Group members and activity outcomes will be documented here.
+## 3. Target Users
+University students who need support with managing their academic tasks and time effectively.
 
-## Results and Evidence
-Screenshots and practical outputs will be added here.
+## 4. Key Features
+- AI Study Planner – Creates personalised study plans.
+- Assignment Reminders – Reminds students about assignment deadlines.
+- Lecture Timetable – Organises lecture schedules.
+- Task Prioritisation – Helps students focus on important tasks.
+- Progress Tracker – Tracks completed tasks and study progress.
 
-## Observations
-Observations and challenges will be recorded here.
+## 5. Visual Prototype
+A visual mock-up of the UniFlow mobile application was created to demonstrate its main features and interface.
 
-## Learning Outcomes
-Knowledge and skills gained from this laboratory will be summarized here.
+## 6. Use of LLM
+An LLM was used as a product-development assistant to generate the product concept, suggest features, identify target users and support the visual prototype design.
+
+## 7. Learning Outcomes
+- Understood how LLMs can support product development.
+- Applied AI to an everyday student problem.
+- Developed a product concept and identified its key features.
+- Explored visual prototyping for an AI-powered product.
