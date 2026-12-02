@@ -18,9 +18,7 @@ When a user submits a question, the system converts the question into an embeddi
 
 ## Results and Evidence
 
-The RAG application was successfully launched and tested using a university assessment brief in PDF format.
-
-The following screenshots provide evidence of the practical work:
+The RAG application was successfully launched and tested using a university assessment brief in PDF format. Testing demonstrated PDF processing and question answering in English and Sinhala. However, some questions produced irrelevant or incomplete responses, highlighting limitations in document retrieval and answer generation.
 
 ### Figure 1 – Application Interface
 ![Application Interface](01_app_interface.png)
