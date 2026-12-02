@@ -17,3 +17,20 @@ Observations, challenges and limitations encountered during the practical will b
 
 ## Learning Outcomes
 Knowledge and skills gained from this laboratory will be summarized here.
+
+## Practical Evidence
+
+### Figure 1 – Application Interface
+![Application Interface](01_app_interface.png)
+
+### Figure 2 – PDF Processing
+![PDF Processing](02_pdf_processed.png)
+
+### Figure 3 – English Question and Answer
+![English Question](03_english_question.png)
+
+### Figure 4 – Sinhala Question and Answer
+![Sinhala Question](04_sinhala_question.png)
+
+### Figure 5 – Retrieval Limitation
+![Retrieval Limitation](05_retrieval_limitation.png)
