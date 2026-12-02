@@ -17,13 +17,48 @@ The system follows a Retrieval-Augmented Generation architecture. First, the upl
 When a user submits a question, the system converts the question into an embedding and retrieves relevant document chunks from the vector database. The retrieved context is then provided to the locally running Llama 3.2 3B language model through Ollama to generate an answer. Streamlit provides the user interface for uploading PDF documents and asking questions in English or Sinhala.
 
 ## Results and Evidence
-Screenshots of the working RAG application and actual question-answering outputs will be added here.
+
+The RAG application was successfully launched and tested using a university assessment brief in PDF format.
+
+The following screenshots provide evidence of the practical work:
+
+### Figure 1 – Application Interface
+![Application Interface](01_app_interface.png)
+
+### Figure 2 – PDF Processing
+![PDF Processing](02_pdf_processed.png)
+
+### Figure 3 – English Question and Answer
+![English Question](03_english_question.png)
+
+### Figure 4 – Sinhala Question and Answer
+![Sinhala Question](04_sinhala_question.png)
+
+### Figure 5 – Retrieval Limitation
+![Retrieval Limitation](05_retrieval_limitation.png)
 
 ## Observations
-Observations, challenges and limitations encountered during the practical will be recorded here.
+
+During testing, the application successfully processed the uploaded university assessment PDF.
+
+The system provided a correct answer to a question about the C1 report word count. It also supported questions in both English and Sinhala.
+
+However, some questions, particularly questions about Section 5, produced irrelevant or incomplete answers. Some Sinhala responses also lacked clarity and repeated information.
+
+These observations showed that the quality of RAG responses depends on document retrieval, the relevance of retrieved content and the language model's ability to generate accurate answers.
 
 ## Learning Outcomes
-Knowledge and skills gained from this laboratory will be summarized here.
+
+Through this practical, I gained an understanding of how Retrieval-Augmented Generation combines document retrieval with Large Language Models.
+
+I learned how to:
+- Build a basic RAG application using Python and Streamlit.
+- Process uploaded PDF documents.
+- Use embedding models to represent text as vectors.
+- Store and retrieve document chunks using ChromaDB.
+- Connect a locally running language model through Ollama.
+- Test question answering in English and Sinhala.
+- Identify limitations such as irrelevant retrieval and unclear responses.
 
 ## Practical Evidence
 
