@@ -1,38 +1,39 @@
-# LLM Practical Portfolio
+# PUSL3205 – Large Language Models and Generative AI
+## Practical Portfolio
 
-**Module:** PUSL3205 – Large Language Models and Generative AI
+This repository contains my individual practical portfolio for the PUSL3205 – Large Language Models and Generative AI module.
 
-This repository contains my practical laboratory activities, implementations, results, observations, and learning outcomes completed throughout the module.
+The portfolio documents the laboratory activities, implementations, experiments, results, observations, challenges, and learning outcomes completed throughout the module.
 
-## Laboratory Sessions
+## Laboratory Activities
 
-| Lab | Topic | Repository |
+| Laboratory | Description | Repository |
 |---|---|---|
 | Lab 01 | Machine Learning – Sentiment Analysis | [View Lab 01](./Lab-01-Machine-Learning/) |
 | Lab 02 | LLMs in Everyday Life | [View Lab 02](./Lab-02-LLM-Everyday-Life/) |
 | Lab 03 | Developing a Tiny Transformer Language Model | [View Lab 03](./Lab-03-Tiny-Transformer/) |
-| Lab 04 | Fine-Tuning a Pre-trained Language Model using LoRA | [View Lab 04](./Lab-04-Fine-Tuning/) |
+| Lab 04 | Fine-Tuning a Pre-trained Language Model | [View Lab 04](./Lab-04-Fine-Tuning/) |
 | Lab 05 | Retrieval-Augmented Generation (RAG) | [View Lab 05](./Lab-05-RAG/) |
+| AI Agents | AI Agents Practical Activity | [View AI Agents](./Lab-05-AI-Agents/) |
 
-## Repository Contents
+## Portfolio Documentation
 
-Each laboratory folder contains relevant practical work, source code or notebooks, documentation, results, and supporting evidence where applicable.
+Each laboratory section includes relevant documentation such as:
+
+- Laboratory session and objectives
+- Tasks and implementation details
+- Code, notebooks, and configurations
+- Results and supporting evidence
+- Observations and challenges
+- Learning outcomes
 
 ## Final Reflection
 
-My overall learning experience, challenges, skills gained, and future improvements are documented here:
+[Read the Final Reflection](./Final-Reflection.md)
 
-[Read Final Reflection](./Final-Reflection.md)
+## Module Information
 
-## Learning Objectives
+- **Module:** PUSL3205 – Large Language Models and Generative AI
+- **Assessment:** Individual Practical Portfolio
+- **Platform:** GitHub
 
-- Understand fundamental machine learning and language model concepts.
-- Implement and experiment with Transformer architectures.
-- Explore parameter-efficient fine-tuning techniques.
-- Develop document-based question-answering systems using RAG.
-- Evaluate AI outputs and identify limitations.
-- Document practical implementations and learning outcomes.
-
----
-
-**Module:** PUSL3205 – Large Language Models and Generative AI
