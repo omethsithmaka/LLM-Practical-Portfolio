@@ -79,6 +79,7 @@ The model also generated text from the prompt "one day". However, the generated 
 - The generated text demonstrated basic language generation but lacked full coherence.
 
 These results indicate that the small Transformer learned some basic language patterns. However, further training and improvements are needed to produce more coherent stories.
+The validation evaluation on 200 stories produced a validation loss of 4.9258 and a perplexity of 137.7938. The loss curve visualised the training loss across three epochs and the final validation loss. The hyperparameter experiment compared model configurations using 2 and 4 attention heads. Model weights and configuration were saved successfully.
 
 ## 7. Learning Outcomes
 
