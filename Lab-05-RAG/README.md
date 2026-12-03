@@ -30,6 +30,15 @@ However, some questions, particularly questions about Section 5, produced irrele
 
 These observations showed that the quality of RAG responses depends on document retrieval, the relevance of retrieved content and the language model's ability to generate accurate answers.
 
+### Errors and Fixes
+
+| Issue observed | Action / Fix |
+|---|---|
+| Some questions about Section 5 returned irrelevant or incomplete answers. | Identified this as a document retrieval limitation during testing. |
+| Some Sinhala responses lacked clarity and repeated information. | Recorded this as an area requiring further improvement. |
+
+*Note: These limitations were observed during testing. Further improvements are recommended; no unverified fixes are claimed.*
+
 ## Learning Outcomes
 
 Through this practical, I gained an understanding of how Retrieval-Augmented Generation combines document retrieval with Large Language Models.
