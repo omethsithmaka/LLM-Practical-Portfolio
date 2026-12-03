@@ -93,6 +93,8 @@ Through this laboratory, I learned:
 - How to evaluate model performance.
 - How to generate text using a trained language model.
 - The limitations of small language models.
+- - How to evaluate a Transformer language model using validation loss and perplexity.
+- How to compare model configurations and save trained model parameters.
 
 ## 8. Conclusion
 
