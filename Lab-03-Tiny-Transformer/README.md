@@ -7,95 +7,102 @@
 
 ## 2. Objective
 
-The objective of this laboratory was to understand the basic architecture and working principles of a Transformer language model by building and training a small model using PyTorch and the TinyStories dataset.
+The objective of this laboratory was to understand the architecture and working principles of a Transformer language model by building and training a small model using PyTorch and the TinyStories dataset.
 
 ## 3. Tasks and Implementation
 
-The following practical activities were completed:
+The following tasks were completed:
 
-- Installed and imported the required Python libraries, including PyTorch, Pandas, Matplotlib and Hugging Face Datasets.
-- Loaded the TinyStories dataset from Hugging Face.
-- Explored sample stories and analysed story lengths.
-- Created a word-level vocabulary using the most frequent words.
-- Tokenized text and converted words into numerical token IDs.
-- Prepared input and target sequences for next-token prediction.
-- Implemented a small Transformer model using PyTorch.
-- Initialized and trained the model for three epochs.
-- Evaluated next-token prediction accuracy.
+- Loaded and explored the TinyStories dataset from Hugging Face.
+- Examined sample stories and text lengths.
+- Created a simple word-level tokenizer.
+- Converted text into numerical token sequences.
+- Prepared input and target sequences for language modelling.
+- Implemented a Tiny Transformer model using PyTorch.
+- Trained the model for three epochs.
 - Generated a short story using the trained model.
+- Evaluated the model using validation loss and perplexity.
+- Conducted a small hyperparameter configuration comparison.
 
-## 4. Model Architecture
+### Model Configuration
 
-A small Transformer language model was implemented using PyTorch.
-
-The model included:
-- Token embeddings
-- Positional embeddings
-- Transformer encoder layers
-- Causal attention masking
-- Layer normalization
-- Linear output layer
-
-**Model configuration:**
-- Embedding dimension: 64
-- Attention heads: 4
-- Transformer layers: 2
-- Maximum sequence length: 64
-- Vocabulary size: 10,002
-- Total parameters: 1,361,426
-
-## 5. Results and Evidence
-
-The practical implementation produced the following results:
-
-| Measurement | Result |
-|---|---:|
-| Training stories analysed | 1,000 |
-| Average story length | 183.8 words |
-| Vocabulary size | 10,002 |
+| Parameter | Value |
+|---|---|
+| Embedding dimension | 64 |
+| Attention heads | 4 |
+| Transformer layers | 2 |
+| Feedforward dimension | 128 |
 | Training epochs | 3 |
-| Initial training loss | 7.3872 |
-| Final training loss | 5.4590 |
-| Training next-token accuracy | 19.57% |
-| Validation stories evaluated | 200 |
-| Validation loss | 4.9258 |
-| Validation perplexity | 137.7938 |
-| Hyperparameter experiment | Compared configurations with 2 and 4 attention heads |
-| Model saving | Model weights and configuration saved successfully |
+| Vocabulary size | 10,002 |
 
-The training loss decreased over the three epochs, showing that the model learned patterns from the training data.
+## 4. Results and Evidence
 
-The model also generated text from the prompt "one day". However, the generated story contained repeated words and sentences.
+### Training Results
 
-**Evidence:** The Jupyter Notebook `Lab03_Tiny_Transformer.ipynb` contains the implementation, code outputs and generated text.
+| Epoch | Training Loss |
+|---|---:|
+| 1 | 7.3872 |
+| 2 | 5.8557 |
+| 3 | 5.4590 |
 
-## 6. Observations
+The training loss decreased over the three epochs.
 
-- The TinyStories dataset was successfully loaded from Hugging Face.
-- Text preprocessing and tokenization converted stories into numerical sequences.
-- The Transformer architecture was successfully defined and initialized.
-- Training loss decreased from 7.3872 to 5.4590.
-- The training next-token prediction accuracy was 19.57%.
-- The generated text demonstrated basic language generation but lacked full coherence.
+### Validation Results
 
-These results indicate that the small Transformer learned some basic language patterns. However, further training and improvements are needed to produce more coherent stories.
-The validation evaluation on 200 stories produced a validation loss of 4.9258 and a perplexity of 137.7938. The loss curve visualised the training loss across three epochs and the final validation loss. The hyperparameter experiment compared model configurations using 2 and 4 attention heads. Model weights and configuration were saved successfully.
+- Validation samples used: 200
+- Validation loss: 4.9080
+- Perplexity: 135.3633
+
+A training and validation loss graph was generated to visualize the results. The validation loss was calculated after training, so the same validation value is displayed across the three epochs.
+
+### Hyperparameter Experiment
+
+The original configuration was compared with a smaller configuration:
+
+- Original: 4 attention heads and 2 Transformer layers.
+- Smaller: 2 attention heads and 1 Transformer layer.
+
+The experiment compared model parameter counts. A separate training performance comparison was not conducted.
+
+## 5. Observations
+
+- The training loss decreased during training.
+- The model successfully processed text and generated a short story.
+- Generated stories contained some repeated words and lacked full coherence.
+- The validation loss was 4.9080.
+- The perplexity value was 135.3633.
+- The model has limitations due to its small training setup and limited training duration.
+- Further hyperparameter experiments may improve performance.
+
+## 6. Errors and Fixes
+
+| Issue encountered | Action taken |
+|---|---|
+| Dataset variable was not defined | Re-ran the dataset loading cell |
+| `sample_stories` was not defined | Re-ran the text preparation cell |
+| `TensorDataset` was not defined | Imported `TensorDataset` and `DataLoader` |
+| Model variable was not defined | Re-ran the model initialization and training cells |
 
 ## 7. Learning Outcomes
 
-Through this laboratory, I learned:
+Through this practical, I learned:
 
-- How to load and explore a text dataset using Hugging Face.
-- How to create a word-level vocabulary and tokenize text.
-- How Transformer architecture works at a basic level.
-- How to prepare sequences for next-token prediction.
-- How to build and train a small Transformer model using PyTorch.
-- How to evaluate model performance.
-- How to generate text using a trained language model.
-- The limitations of small language models.
-- - How to evaluate a Transformer language model using validation loss and perplexity.
-- How to compare model configurations and save trained model parameters.
+- How to load and explore a text dataset.
+- How word-level tokenization works.
+- How to prepare input and target sequences.
+- How Transformer encoder layers and attention heads work.
+- How to train a language model using PyTorch.
+- How to evaluate a model using validation loss and perplexity.
+- How to visualize training results using Matplotlib.
+- How model configurations affect parameter counts.
 
 ## 8. Conclusion
 
-This laboratory provided practical experience in developing a small Transformer language model using PyTorch and the TinyStories dataset. The model was successfully implemented and trained for three epochs. Although it generated text from a given prompt, the output contained repetition and lacked full coherence. Overall, this practical improved my understanding of Transformer architecture, tokenization, model training and text generation.
+This practical provided hands-on experience in developing a small Transformer language model using PyTorch and TinyStories. The model was successfully trained and evaluated using validation data. Although the generated stories were not fully coherent, the practical improved my understanding of Transformer architecture, tokenization, model training, and evaluation.
+
+## 9. Repository Files
+
+- `Lab03_Tiny_Transformer.ipynb` – Complete practical notebook, implementation, outputs and evaluation.
+- `README.md` – Laboratory documentation.
+- `config.json` – Model configuration file.
+- `tiny_transformer.pth` – Saved model checkpoint.
