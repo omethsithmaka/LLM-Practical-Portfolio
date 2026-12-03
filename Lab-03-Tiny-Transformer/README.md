@@ -57,6 +57,11 @@ The practical implementation produced the following results:
 | Initial training loss | 7.3872 |
 | Final training loss | 5.4590 |
 | Training next-token accuracy | 19.57% |
+| Validation stories evaluated | 200 |
+| Validation loss | 4.9258 |
+| Validation perplexity | 137.7938 |
+| Hyperparameter experiment | Compared configurations with 2 and 4 attention heads |
+| Model saving | Model weights and configuration saved successfully |
 
 The training loss decreased over the three epochs, showing that the model learned patterns from the training data.
 
