@@ -29,6 +29,8 @@ For example, the Tiny Transformer model showed decreasing training loss, but its
 
 The RAG practical demonstrated how retrieving relevant information from documents can support question answering, while also showing that retrieval quality affects the reliability of responses.
 
+The AI Agents practical introduced me to tool-using agents and the integration of an Ollama language model with external tools. Building a calculator agent helped me understand how an AI system can select and use tools to perform tasks. I also learned that correct dependency installation and environment configuration are essential for successful execution.
+
 ## Future Improvements
 
 In future projects, I would:
